@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Tahoma", "Segoe UI", system-ui, sans-serif;
+  --font-brand: "Plus Jakarta Sans", "Vazirmatn", system-ui, sans-serif;
+  --color-brand: #02A5BB;
+  --color-brand-hover: #028FA3;
+  --color-brand-soft: #E9F7F9;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    direction: rtl;
+  }
+
+  body {
+    background-color: #F6F8F9;
+    color: #0F172A;
+    margin: 0;
+    min-height: 100dvh;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-brand {
+  font-family: var(--font-brand);
+}
+
+/* Subtle modal entrance animation */
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes overlayFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-modal-in {
+  animation: modalFadeIn 180ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-overlay-in {
+  animation: overlayFadeIn 150ms ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-in,
+  .animate-overlay-in {
+    animation: none;
+  }
+}

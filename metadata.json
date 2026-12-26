@@ -1,0 +1,6 @@
+{
+  "name": "ATOLAYA",
+  "description": "مدیریت سفارشات، وضعیت ارسال و حسابداری سود و فروش تابلوهای آتولایا",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
